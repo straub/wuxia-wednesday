@@ -23,7 +23,7 @@
     "cytoscape-fcose": "2.2.0",
     "cytoscape-layout-utilities": "1.1.1",
     "moviedb-promise": "4.0.8",
-    "nuxt": "3.14.1592",
+    "nuxt": "3.21.11",
     "sass": "1.108.2",
     "stats.js": "0.17.0"
   }
